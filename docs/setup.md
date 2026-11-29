@@ -16,8 +16,8 @@ The core JSON/CSV workflow does not require TShark or VMware.
 ## 2. Clone the Repository
 
 ```bash
-git clone https://github.com/poncema4/NetDefender.git
-cd NetDefender
+git clone https://github.com/poncema4/netdefender.git
+cd netdefender
 ```
 
 ## 3. Linux Setup
