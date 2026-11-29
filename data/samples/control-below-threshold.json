@@ -1,0 +1,7 @@
+[
+  {"timestamp":"2026-01-01T12:20:00Z","source_ip":"192.0.2.10","destination_ip":"192.0.2.20","protocol":"TCP","source_port":41000,"destination_port":22,"tcp_flags":"SYN"},
+  {"timestamp":"2026-01-01T12:20:01Z","source_ip":"192.0.2.10","destination_ip":"192.0.2.20","protocol":"TCP","source_port":41001,"destination_port":80,"tcp_flags":"SYN"},
+  {"timestamp":"2026-01-01T12:20:02Z","source_ip":"192.0.2.10","destination_ip":"192.0.2.20","protocol":"TCP","source_port":41002,"destination_port":443,"tcp_flags":"SYN"},
+  {"timestamp":"2026-01-01T12:20:03Z","source_ip":"192.0.2.10","destination_ip":"192.0.2.20","protocol":"TCP","source_port":41003,"destination_port":8080,"tcp_flags":"SYN"},
+  {"timestamp":"2026-01-01T12:20:04Z","source_ip":"192.0.2.10","destination_ip":"192.0.2.20","protocol":"TCP","source_port":41004,"destination_port":3306,"tcp_flags":"SYN"}
+]
