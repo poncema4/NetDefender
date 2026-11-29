@@ -5,7 +5,7 @@ This demo runs on any Windows or Linux laptop with Python. It does not need the 
 ## One-time setup
 
 ```powershell
-cd NetDefender
+cd netdefender
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # Linux: source .venv/bin/activate
 pip install -r requirements.txt
