@@ -236,7 +236,7 @@ python -m pytest
 The current suite should complete with:
 
 ```text
-17 passed
+20 passed
 ```
 
 To run the deterministic sample and generate an HTML report:
@@ -261,3 +261,4 @@ The GitHub Actions workflow validates package installation, the full test suite,
 - [Detection Rules](docs/rules.md)
 - [Evidence](docs/evidence.md)
 - [Lab IP Plan](topology/ip-plan.md)
+- [Live Demo](docs/DEMO.md)
